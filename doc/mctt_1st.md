@@ -3,7 +3,7 @@
 | beex9_123 / zwecho / queen_bee |
 | ------------- |
 | libbeex9 |
-| libutilx (multicast_api) |
+| libutilsx9 (multicast_api) |
 
 # 2. App and Sequence
 #### A. queen_bee
