@@ -11,7 +11,7 @@
 > 5. Fixed Data Struct and include zwave (hcapi v8_12)
 
 # 2. Depend on
-## -  [utilx9](https://github.com/lankahsu520/utilx9)
+## -  [utilsX9](https://github.com/lankahsu520/utilsX9)
 ## -  [zwave/zware](https://www.silabs.com/wireless/z-wave)
 
 # 3. Current Status

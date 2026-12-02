@@ -20,7 +20,7 @@ extern "C"
 {
 #endif
 
-#include "utilx9.h"
+#include "utilsx9.h"
 
 #include "beex9_report.h"
 #include "beex9_translater.h"
